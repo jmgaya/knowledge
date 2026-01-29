@@ -16,6 +16,7 @@
 * [Edvins Antonovs](https://edvins.io/)
 * [Artem Zakharchenko](https://kettanaito.com/)
 * [Kent C. Dodds](https://kentcdodds.com/)
+* [Andrej Karpathy](https://karpathy.ai/)
 
 ## articles
 
@@ -46,6 +47,9 @@
 * [Spec-Driven Development](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
 * [AI-Assisted Coding](https://addyo.substack.com/p/the-70-problem-hard-truths-about)
 * [AI-Spec Driven Development](https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/)
+* [The spelled-out intro to language modeling: building makemore](https://www.youtube.com/watch?v=PaCmpygFfXo)
+* [Most devs don’t understand how context windows work](https://www.youtube.com/watch?v=-uW5-TaVXu4)
+* [Most devs don't understand how LLM tokens work](https://www.youtube.com/watch?v=nKSk_TiR8YA)
 
 ### productivity
 
