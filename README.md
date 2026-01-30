@@ -1,4 +1,4 @@
-# knowledge
+# knowledge ✨
 
 ## people
 
@@ -17,6 +17,7 @@
 * [Artem Zakharchenko](https://kettanaito.com/)
 * [Kent C. Dodds](https://kentcdodds.com/)
 * [Andrej Karpathy](https://karpathy.ai/)
+* [Jakub Krehel](https://jakub.kr/)
 
 ## articles
 
