@@ -52,6 +52,7 @@
 * [The spelled-out intro to language modeling: building makemore](https://www.youtube.com/watch?v=PaCmpygFfXo)
 * [Most devs don’t understand how context windows work](https://www.youtube.com/watch?v=-uW5-TaVXu4)
 * [Most devs don't understand how LLM tokens work](https://www.youtube.com/watch?v=nKSk_TiR8YA)
+* [Just talk to it](https://steipete.me/posts/just-talk-to-it)
 
 ### productivity
 
